@@ -58,7 +58,7 @@
 
 <br><br>
 
-[![Twitter: Riochin](https://img.shields.io/twitter/follow/Riochin555?style=social)](https://twitter.com/Riochin555)
+[![Twitter: Riochin](https://img.shields.io/twitter/follow/Riochin?style=social)](https://twitter.com/Riochin)
 <img src="https://komarev.com/ghpvc/?username=Riochin" />
 
 
